@@ -1,0 +1,13 @@
+Personal Finance Report
+=======================
+
+Type: income, Category: salary, Amount: 1222.00 USD, Date: 2026-03-19
+Type: expense, Category: food, Amount: 345.00 USD, Date: 2026-03-19
+
+Category Summary:
+food: 345.00 USD
+
+Financial Summary:
+Total Income: 1222.00 USD
+Total Expenses: 345.00 USD
+Current Balance: 877.00 USD
